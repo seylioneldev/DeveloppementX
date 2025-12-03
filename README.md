@@ -1,0 +1,27 @@
+# DeveloppementX
+
+Projet de développement
+
+## Description
+
+Ce projet contient...
+
+## Installation
+
+```bash
+# Instructions d'installation à venir
+```
+
+## Utilisation
+
+```bash
+# Instructions d'utilisation à venir
+```
+
+## Contribution
+
+Les contributions sont les bienvenues !
+
+## Licence
+
+À définir
